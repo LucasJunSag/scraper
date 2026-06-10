@@ -3,14 +3,14 @@
 ## Environment: Python 3.x, requests, BeautifulSoup
 
 ## Installation:
-    ```bash
-    pip install -r requirements.txt
-    ```
+```bash
+pip install -r requirements.txt
+```
 
 ## Usage:
-    ```bash
-    python scraper.py
-    ```
+```bash
+python scraper.py
+```
 
 ## Output:
 The output will be a CSV file named `douban_top250.csv` containing the following columns:
