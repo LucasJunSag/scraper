@@ -1,4 +1,4 @@
-# This is a Douban movie data crawler, which scrapes the top 250 movies from Douban and saves the data in a CSV file.
+# a Douban movie data crawler
 
 ## Environment: Python 3.x, requests, BeautifulSoup
 
